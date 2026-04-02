@@ -138,7 +138,6 @@ export default function App() {
 
       {/* ── Header ─────────────────────────────────────────────────────────── */}
       <header className="header">
-        <div className="header-badge">🏆 Hackathon 2026</div>
         <h1 className="header-title">
           Off-Road Semantic<br />
           <span className="gradient-text">Scene Segmentation</span>
@@ -150,7 +149,7 @@ export default function App() {
         <div className="header-chips">
           <span className="chip">🧠 DINOv2 Backbone</span>
           <span className="chip">🗺 10 Classes</span>
-          <span className="chip">📊 Val IoU 0.51+</span>
+          <span className="chip">📊 Val IoU 0.52+</span>
           <span className="chip">⚡ Mixed Precision</span>
         </div>
       </header>
