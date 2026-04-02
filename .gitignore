@@ -1,0 +1,21 @@
+# Model weights (too large for GitHub)
+*.pth
+*.pt
+
+# Dataset (too large)
+Offroad_Segmentation_Training_Dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Training stats images (optional - remove if you want to push plots)
+train_stats/
+train_stats_optimized/
+train_stats_v3/
+train_stats_v4/
+
+# Conda/pip
+*.egg-info/
+.env
